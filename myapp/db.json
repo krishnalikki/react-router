@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "wipro",
+      "price": 20.25
+    },
+    {
+      "id": "2",
+      "name": "product2",
+      "price": 10.5
+    },
+    {
+      "id": "3",
+      "name": "product3",
+      "price": 11.75
+    },
+    {
+      "name": "bosch",
+      "price": "24700.23",
+      "id": "4ZsCSvNXrzA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
